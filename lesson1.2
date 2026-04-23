@@ -1,0 +1,58 @@
+<!-- Question:
+- The div width is 500px
+- Center the div horizontally
+- Add padding of 20px
+- Set background color to blueviolet
+- Repeat the color line using RGB, HSL, and Hex
+- Create another div with same color but 50% opacity (Alpha)
+- Create another div with same color but 10% opacity (Alpha)
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Task</title>
+
+<style>
+/* Base style for all divs */
+.assign-1-shape-1,
+.assign-1-shape-2,
+.assign-1-shape-3 {
+    width: 500px;
+    margin: 20px auto; /* horizontal centering */
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+/* First Div (Normal Color) */
+.assign-1-shape-1 {
+    background-color: blueviolet;
+    background-color: rgb(138, 43, 226);
+    background-color: hsl(271, 76%, 53%);
+    background-color: #8a2be2;
+}
+
+/* Second Div (50% opacity) */
+.assign-1-shape-2 {
+    background-color: rgba(138, 43, 226, 0.5);
+    background-color: hsla(271, 76%, 53%, 0.5);
+}
+
+/* Third Div (10% opacity) */
+.assign-1-shape-3 {
+    background-color: rgba(138, 43, 226, 0.1);
+    background-color: hsla(271, 76%, 53%, 0.1);
+}
+</style>
+
+</head>
+<body>
+
+<div class="assign-1-shape-1">Normal Div</div>
+<div class="assign-1-shape-2">Normal Div</div>
+<div class="assign-1-shape-3">Normal Div</div>
+
+</body>
+</html>

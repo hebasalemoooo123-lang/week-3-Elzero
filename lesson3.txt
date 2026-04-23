@@ -1,0 +1,8 @@
+<!-- 
+Question:
+Call an external stylesheet located in a folder next to index.html named "assets",
+inside it a folder named "css", and the file name is "master.css".
+-->
+
+<!-- Correct Path -->
+<link rel="stylesheet" href="assets/css/master.css" />

@@ -1,0 +1,32 @@
+/* Question:
+For the following identifiers, determine whether each one is Valid or Not Valid.
+Write the answer in the comment before each selector.
+*/
+
+/* Valid */
+._user-name {
+}
+
+/* Valid */
+.-user-name {
+}
+
+/* Not Valid (cannot start with a number) */
+.1user-name {
+}
+
+/* Not Valid (cannot start with @) */
+.@user-name {
+}
+
+/* Not Valid (@ is not allowed inside class name) */
+.user@name {
+}
+
+/* Valid */
+._user10name {
+}
+
+/* Valid */
+.u {
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Selectors Answer</title>
+
+<!-- 
+Question:
+Write in a comment what each selector represents.
+-->
+
+<style>
+/* Any Element With Class "title" */
+.title {
+    font-size: 2em;
+    font-weight: bold;
+    color:blueviolet;
+}
+
+/* Selects the element with id "nav" (only one unique element) */
+#nav {
+     background-color: #f0f0f0;
+  padding: 1rem;
+  margin-bottom: 2rem;
+
+}
+
+/* Selects all <div> elements in the page */
+div {
+     margin: 1rem 0;
+  padding: 1rem;
+    
+}
+
+/* Selects all <h2> heading elements */
+h2 {
+     color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 0.5rem;
+}
+</style>
+
+</head>
+<body>
+
+<div class="title">Example Title</div>
+<div id="nav">Navigation Bar</div>
+<div>Normal Div</div>
+<h2>Heading Example</h2>
+
+</body>
+</html>

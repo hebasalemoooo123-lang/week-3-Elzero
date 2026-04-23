@@ -1,0 +1,23 @@
+<!-- Question:
+Call (link) an external Style file located in a folder outside the folder
+that contains index.html. The folder name is "source", inside it a folder
+named "css", and the file name is "main.css".
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>External CSS</title>
+
+    <!-- Answer:
+    ../ means going up one level (parent folder),
+    then الدخول إلى source ثم css ثم الملف main.css
+    -->
+    <link rel="stylesheet" href="../source/css/main.css" />
+
+</head>
+<body>
+
+</body>
+</html>
